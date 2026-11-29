@@ -39,6 +39,11 @@
       box-shadow: 0 18px 40px rgba(44, 34, 25, 0.08);
     }
 
+       /* Extra space only above the first card */
+      .dham-card:first-child {
+        margin-top: clamp(24px, 5vw, 60px);
+      }
+          
     /* Alternate image to the right on every 2nd card for visual variety */
     .dham-card:nth-child(even) {
       flex-direction: row-reverse;
