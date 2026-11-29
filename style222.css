@@ -317,6 +317,11 @@
            .dham-card:nth-child(even) {
                flex-direction: column;
                align-items: stretch;
+               padding: 14px;
+               gap: 14px;
+               max-width: 92%;
+               margin-left: auto;
+               margin-right: auto;
              }
 
            .dham-image,
@@ -327,9 +332,17 @@
              }
 
            .dham-image img {
-               aspect-ratio: 16 / 10;
-               max-height: 300px;
+               aspect-ratio: 16 / 9;
+               max-height: 200px;
              }
+           .dham-content h2 {
+               font-size: 20px;
+               margin-bottom: 8px;   
+           }
+           .dham-content p{
+               font-size: 14px;
+               line-height: 1.5;
+           }
         }
         @media(max-width:480px){
             .hero{
