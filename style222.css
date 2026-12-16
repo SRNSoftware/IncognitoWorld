@@ -1,92 +1,102 @@
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
 }
 
-html{
-scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth;}
 
 body{
-font-family:"Raleway",sans-serif;
-background:#f4f4f4;
-color:#333;
+        font-family:"Raleway",sans-serif;
+        background:#f4f4f4;
+        color:#333;
 }
 
 /* ================= HEADER ================= */ 
 header{
-width:100%;
-min-height:90px;
-padding:0 70px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-position:relative;
-z-index:2;
+        width:100%;
+        min-height:90px;
+        padding:0 70px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        position:relative;
+        z-index:2;
 }           
 
 /* Navigation */
 nav{
-display:flex;
-align-items:center;
-gap:45px;
-margin-left:auto;
-margin-right:40px;
+        display:flex;
+        align-items:center;
+        gap:45px;
+        margin-left:auto;
+        margin-right:40px;
 }
 nav a{
-text-decoration:none;
-color:white;
-font-size:13px;
-letter-spacing:2px;
-transition:.3s;
+        text-decoration:none;
+        color:white;
+        font-size:13px;
+        letter-spacing:2px;
+        transition:.3s;
 }
-nav a:hover{
-color:#FF9933;
-}
+
+nav a:hover{color:#FF9933;}
 
 /* Sign Button */
 .sign-btn{
-padding:12px 28px;
-border:2px solid #fff;
-border-radius:50px;
-text-decoration:none;
-color:white;
-font-size:13px;
-letter-spacing:2px;
-transition:.3s;
-white-space:nowrap;
+        padding:12px 28px;
+        border:2px solid #fff;
+        border-radius:50px;
+        text-decoration:none;
+        color:white;
+        font-size:13px;
+        letter-spacing:2px;
+        transition:.3s;
+        white-space:nowrap;
 }
 .sign-btn:hover{
-background:transparent;
-color:#fff;
-border:2px solid #FF9933;
+        background:transparent;
+        color:#fff;
+        border:2px solid #FF9933;
 }
-        /* ================= HERO SECTION ================= */
 
-        .hero{
-            width:100%;
-            height:85vh;
-            background:url("bg_img-1.png") center/cover no-repeat;
-            position:relative;
-            color:white;
-        }
+/* Mobile Menu */
+.menu{
+        display:none;
+        font-size:30px;
+        cursor:pointer;
+        color: #FF9933;
+}
 
-        .overlay{
-            width:100%;
-            height:100%;
-            background:rgba(0,0,0,.35);
-            position:absolute;
-        }
+.mobile-nav{
+        display:none;
+}
 
-        .logo{
-            position:absolute;
-            top:30px;
-            left:30px;
-            font-size:30px;
-            font-weight:400;
-            letter-spacing:2px;
-        }
+/* ================= HERO SECTION ================= */
+
+.hero{
+        width:100%;
+        height:85vh;
+        background:url("bg_img-1.png") center/cover no-repeat;
+        position:relative;
+        color:white;
+}
+
+.overlay{
+        width:100%;
+        height:100%;
+        background:rgba(0,0,0,.35);
+        position:absolute;            
+}        
+
+.logo{
+        position:absolute;
+        top:30px;
+        left:30px;
+        font-size:30px;
+        font-weight:400;
+        letter-spacing:2px;
+}
 
         .hero-content{
             position:absolute;
