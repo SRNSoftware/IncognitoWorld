@@ -1,74 +1,67 @@
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-        }
- 
-        html{
-            scroll-behavior:smooth;
-        }
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
 
-        body{
-            font-family:"Raleway",sans-serif;
-            background:#f4f4f4;
-            color:#333;
-        }
+html{
+scroll-behavior:smooth;
+}
 
-        /* ================= HEADER ================= */      
+body{
+font-family:"Raleway",sans-serif;
+background:#f4f4f4;
+color:#333;
+}
 
-       header{
-           width:100%;
-           min-height:90px;
-           padding:0 70px;
-           display:flex;
-           align-items:center;
-           justify-content:space-between;
-           position:relative;
-           z-index:2;
-       }
+/* ================= HEADER ================= */ 
+header{
+width:100%;
+min-height:90px;
+padding:0 70px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+position:relative;
+z-index:2;
+}           
 
-       /* Navigation */
+/* Navigation */
+nav{
+display:flex;
+align-items:center;
+gap:45px;
+margin-left:auto;
+margin-right:40px;
+}
+nav a{
+text-decoration:none;
+color:white;
+font-size:13px;
+letter-spacing:2px;
+transition:.3s;
+}
+nav a:hover{
+color:#FF9933;
+}
 
-       nav{
-           display:flex;
-           align-items:center;
-           gap:45px;
-           margin-left:auto;
-           margin-right:40px;
-       }
-       
-       nav a{
-           text-decoration:none;
-           color:white;
-           font-size:13px;
-           letter-spacing:2px;
-           transition:.3s;
-       }
-       
-       nav a:hover{
-           color:#FF9933;
-       }
-       
-       /* Sign Button */
-       
-       .sign-btn{
-           padding:12px 28px;
-           border:2px solid #fff;
-           border-radius:50px;
-           text-decoration:none;
-           color:white;
-           font-size:13px;
-           letter-spacing:2px;
-           transition:.3s;
-           white-space:nowrap;
-       }
-       
-       .sign-btn:hover{
-           background:transparent;
-           color:#fff;
-           border:2px solid #FF9933;
-       }
-
+/* Sign Button */
+.sign-btn{
+padding:12px 28px;
+border:2px solid #fff;
+border-radius:50px;
+text-decoration:none;
+color:white;
+font-size:13px;
+letter-spacing:2px;
+transition:.3s;
+white-space:nowrap;
+}
+.sign-btn:hover{
+background:transparent;
+color:#fff;
+border:2px solid #FF9933;
+}
         /* ================= HERO SECTION ================= */
 
         .hero{
