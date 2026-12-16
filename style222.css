@@ -369,7 +369,10 @@ nav a:hover{color:#FF9933;}
         }
         nav,
         .sign-btn{display:none;}
-        .menu{display:block;}        
+        .menu{
+                display:block;
+                margin-left:auto;
+        }        
         .hero-content h1{font-size:42px;}
         .logo{
                 font-size:24px;
@@ -413,6 +416,7 @@ nav a:hover{color:#FF9933;}
                line-height: 1.5;
         }
         }
+
 @media(max-width:480px){
         .mobile-nav{
                 position:absolute;
@@ -442,7 +446,12 @@ nav a:hover{color:#FF9933;}
                 background:rgba(255,255,255,0.1);
                 border-radius:8px;
         }
-    
+
+        .menu{
+                display:block;
+                margin-left:auto;
+        }
+        
         header{
                 min-height:70px;
                 padding:0 18px;
