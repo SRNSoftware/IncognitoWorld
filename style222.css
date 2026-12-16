@@ -214,152 +214,145 @@ nav a:hover{color:#FF9933;}
        
 /* ================= ABOUT ================= */
        
-       .about{
-           max-width:1200px;
-           margin:auto;
-           padding:20px 20px 60px;
-       }
+.about{
+        max-width:1200px;
+        margin:auto;
+        padding:20px 20px 60px;
+}
        
-       .team-gallery{
-           display:grid;
-           grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-           gap:25px;
-       }
+.team-gallery{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        gap:25px;
+}
        
-       .team-card img{
-           width:100%;
-           display:block;
-           filter:grayscale(100%);
-       }
+.team-card img{
+        width:100%;
+        display:block;
+        filter:grayscale(100%);
+}
        
-       .team-card h3{
-           font-size:28px;
-           font-weight:400;
-           margin:18px 0 10px;
-       }
+.team-card h3{
+        font-size:28px;
+        font-weight:400;
+        margin:18px 0 10px;
+}
        
-       .team-role{
-           color:#777;
-           margin-bottom:15px;
-       }
+.team-role{
+        color:#777;
+        margin-bottom:15px;
+}
        
-       .team-card p{
-           line-height:1.6;
-           margin-bottom:18px;
-       }
+.team-card p{
+        line-height:1.6;
+        margin-bottom:18px;
+}
        
-       .contact-btn{
-           width:100%;
-           padding:12px;
-           border:none;
-           background:#f1f1f1;
-           font-size:16px;
-           cursor:pointer;
-           transition:.3s;
-       }
+.contact-btn{
+        width:100%;
+        padding:12px;
+        border:none;
+        background:#f1f1f1;
+        font-size:16px;
+        cursor:pointer;
+        transition:.3s;
+}
        
-       .contact-btn:hover{
-           background:#ddd;
-       }
+.contact-btn:hover{
+        background:#ddd;
+}
        
-       /* Vertical container holding all sections one by one */
-           .sections-wrapper {
-             max-width: 1200px;
-             margin: 0 auto;
-             display: flex;
-             flex-direction: column;
-             gap: clamp(24px, 4vw, 44px);
-           }
+/* Vertical container holding all sections one by one */
+.sections-wrapper {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: clamp(24px, 4vw, 44px);
+}
        
-           .dham-card {
-             display: flex;
-             align-items: center;
-             gap: clamp(20px, 4vw, 44px);
-             width: 100%;
-             background-color: #fbf9f5;
-             border: 1px solid #e6dec8;
-             border-radius: clamp(14px, 2vw, 22px);
-             padding: clamp(16px, 3vw, 28px);
-             box-shadow: 0 18px 40px rgba(44, 34, 25, 0.08);
-           }
+.dham-card {
+        display: flex;
+        align-items: center;
+        gap: clamp(20px, 4vw, 44px);
+        width: 100%;
+        background-color: #fbf9f5;
+        border: 1px solid #e6dec8;
+        border-radius: clamp(14px, 2vw, 22px);
+        padding: clamp(16px, 3vw, 28px);
+        box-shadow: 0 18px 40px rgba(44, 34, 25, 0.08);
+}
        
-           /* Alternate image to the right on every 2nd card for visual variety */
-           .dham-card:nth-child(even) {
-             flex-direction: row-reverse;
-           }
+/* Alternate image to the right on every 2nd card for visual variety */
+.dham-card:nth-child(even) {flex-direction: row-reverse;}
        
-           .dham-image {
-             flex: 1 1 48%;
-             min-width: 0;
-           }
+.dham-image {
+        flex: 1 1 48%;
+        min-width: 0;
+}
        
-           .dham-image img {
-             width: 100%;
-             aspect-ratio: 4 / 3;
-             max-height: 400px;
-             object-fit: cover;
-             border-radius: clamp(10px, 1.5vw, 16px);
-             display: block;
-           }
+.dham-image img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        max-height: 400px;
+        object-fit: cover;
+        border-radius: clamp(10px, 1.5vw, 16px);
+        display: block;
+}
        
-           .dham-content {
-             flex: 1 1 52%;
-             min-width: 0;
-             padding: 0 8px;
-           }
+.dham-content {
+        flex: 1 1 52%;
+        min-width: 0;
+        padding: 0 8px;
+}
        
-           .dham-tag {
-             display: block;
-             font-size: clamp(11px, 1.2vw, 12px);
-             font-weight: 600;
-             letter-spacing: 1.8px;
-             text-transform: uppercase;
-             color: #7a6855;
-             margin-bottom: 10px;
-           }
+.dham-tag {
+        display: block;
+        font-size: clamp(11px, 1.2vw, 12px);
+        font-weight: 600;
+        letter-spacing: 1.8px;
+        text-transform: uppercase;
+        color: #7a6855;
+        margin-bottom: 10px;
+}
        
-           .dham-content h2 {
-             font-family: 'Georgia', 'Times New Roman', serif;
-             font-size: clamp(24px, 3.4vw, 36px);
-             line-height: 1.18;
-             font-weight: 700;
-             color: #2b2118;
-             margin-bottom: clamp(12px, 2vw, 18px);
-           }
+.dham-content h2 {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-size: clamp(24px, 3.4vw, 36px);
+        line-height: 1.18;
+        font-weight: 700;
+        color: #2b2118;
+        margin-bottom: clamp(12px, 2vw, 18px);
+}
        
-           .dham-content p {
-             font-size: clamp(14.5px, 1.5vw, 16px);
-             line-height: 1.7;
-             color: #4a3f35;
-           }
+.dham-content p {
+        font-size: clamp(14.5px, 1.5vw, 16px);
+        line-height: 1.7;
+        color: #4a3f35;
+}
 
-           /* Extra space only above the first card */
-           .dham-card:first-child {
-             margin-top: clamp(24px, 5vw, 60px);
-           }
+/* Extra space only above the first card */
+.dham-card:first-child {margin-top: clamp(24px, 5vw, 60px);}
 
-        /* ================= RESPONSIVE ================= */
+/* ================= RESPONSIVE ================= */
 
-        @media(max-width:768px){
+@media(max-width:768px){
         .mobile-nav{
-               position:absolute;
-               top:75px;
-               right:25px;
-               width:450px;
-               display:none;
-               flex-direction:column;
-               background:rgba(15,16,18,0.95);
-               border:1px solid rgba(255,255,255,0.2);
-               border-radius:15px;
-               padding:15px;
-               z-index:10;
-           }
-
-           .mobile-nav.active{
-               display:flex;
-           }
+                position:absolute;
+                top:75px;
+                right:25px;
+                width:450px;
+                display:none;
+                flex-direction:column;
+                background:rgba(15,16,18,0.95);
+                border:1px solid rgba(255,255,255,0.2);
+                border-radius:15px;
+                padding:15px;
+                z-index:10;
+        }
+        .mobile-nav.active{display:flex;}
        
-           .mobile-nav a{
+        .mobile-nav a{
                color:white;
                text-decoration:none;
                padding:12px;
@@ -367,49 +360,34 @@ nav a:hover{color:#FF9933;}
                letter-spacing:2px;
            }
 
-           .mobile-nav a:hover{
+        .mobile-nav a:hover{
                background:rgba(255,255,255,0.1);
                border-radius:8px;
-           }
+         }
        
-           header{
-               min-height:75px;
-               padding:0 25px;
-           }
+        header{
+                min-height:75px;
+                padding:0 25px;
+        }
        
-           nav,
-           .sign-btn{
-               display:none;
-           }
-       
-           .menu{
-               display:block;
-           }
-
-               
-           .hero-content h1{
-                font-size:42px;
-            }
-            .logo{
+        nav,
+        .sign-btn{display:none;}
+        .menu{display:block;}        
+        .hero-content h1{font-size:42px;}
+        .logo{
                 font-size:24px;
                 top:20px;
                 left:20px;
-            }
-            .gallery{
-                grid-template-columns:repeat(2,1fr);
-            }
-            .countdown{
-                font-size:22px;
-            }
-            .section-heading{
-               font-size:32px;
-           }
-           .project-gallery,
-           .team-gallery{
+        }
+        .gallery{grid-template-columns:repeat(2,1fr);}
+        .countdown{font-size:22px;}
+        .section-heading{  font-size:32px;}
+        .project-gallery,
+        .team-gallery{
                grid-template-columns:repeat(2,1fr);
-           }
-           .dham-card,
-           .dham-card:nth-child(even) {
+        }
+        .dham-card,
+        .dham-card:nth-child(even) {
                flex-direction: column;
                align-items: stretch;
                padding: 14px;
@@ -417,53 +395,42 @@ nav a:hover{color:#FF9933;}
                max-width: 92%;
                margin-left: auto;
                margin-right: auto;
-             }
+        }
 
-           .dham-image,
-           .dham-content {
+        .dham-image,
+        .dham-content {
                flex: 1 1 auto;
                width: 100%;
                padding: 0;
-             }
+        }
 
-           .dham-image img {
+        .dham-image img {
                aspect-ratio: 16 / 9;
                max-height: 200px;
-             }
-           .dham-content h2 {
+        }
+        .dham-content h2 {
                font-size: 20px;
                margin-bottom: 8px;   
-           }
-           .dham-content p{
+        }
+        .dham-content p{
                font-size: 14px;
                line-height: 1.5;
-           }
         }
-        @media(max-width:480px){
-            .hero{
-               height:75vh;
-            }
-            .hero-content h1{
+        }
+@media(max-width:480px){
+        .hero{height:75vh;}
+        .hero-content h1{
                 font-size:30px;
                 letter-spacing:2px;
-            }
-            .gallery{
-                grid-template-columns:1fr;
-            }
-            .holiday-title h2{
-                font-size:30px;
-            }
-            .footer{
+        }
+        .gallery{grid-template-columns:1fr;}
+        .holiday-title h2{font-size:30px;}
+        .footer{
                 font-size:14px;
                 left:20px;
                 bottom:20px;
-            }
-            .section-heading{
-               font-size:28px;
-           }
-       
-           .project-gallery,
-           .team-gallery{
-               grid-template-columns:1fr;
-           }
+        }
+        .section-heading{font-size:28px;}
+        .project-gallery,
+        .team-gallery{grid-template-columns:1fr;}
         }
