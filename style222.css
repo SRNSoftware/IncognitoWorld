@@ -68,9 +68,7 @@ nav a:hover{color:#FF9933;}
         color: #FF9933;
 }
 
-.mobile-nav{
-        display:none;
-}
+.mobile-nav{display:none;}
 
 /* ================= HERO SECTION ================= */
 
@@ -351,7 +349,6 @@ nav a:hover{color:#FF9933;}
                 z-index:10;
         }
         .mobile-nav.active{display:flex;}
-       
         .mobile-nav a{
                color:white;
                text-decoration:none;
@@ -359,17 +356,14 @@ nav a:hover{color:#FF9933;}
                font-size:13px;
                letter-spacing:2px;
            }
-
         .mobile-nav a:hover{
                background:rgba(255,255,255,0.1);
                border-radius:8px;
          }
-       
         header{
                 min-height:75px;
                 padding:0 25px;
         }
-       
         nav,
         .sign-btn{display:none;}
         .menu{display:block;}        
@@ -403,7 +397,6 @@ nav a:hover{color:#FF9933;}
                width: 100%;
                padding: 0;
         }
-
         .dham-image img {
                aspect-ratio: 16 / 9;
                max-height: 200px;
@@ -418,6 +411,39 @@ nav a:hover{color:#FF9933;}
         }
         }
 @media(max-width:480px){
+        .mobile-nav{
+                position:absolute;
+                top:75px;
+                right:25px;
+                width:310px;
+                display:none;
+                flex-direction:column;
+                background:rgba(15,16,18,0.95);
+                border:1px solid rgba(255,255,255,0.2);
+                border-radius:15px;
+                padding:15px;
+                z-index:10;
+        }
+
+        .mobile-nav.active{display:flex;}
+
+        .mobile-nav a{
+                color:white;
+                text-decoration:none;
+                padding:12px;
+                font-size:13px;
+                letter-spacing:2px;
+        }
+
+        .mobile-nav a:hover{
+                background:rgba(255,255,255,0.1);
+                border-radius:8px;
+        }
+    
+        header{
+                min-height:70px;
+                padding:0 18px;
+        }
         .hero{height:75vh;}
         .hero-content h1{
                 font-size:30px;
