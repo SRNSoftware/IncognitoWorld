@@ -98,130 +98,121 @@ nav a:hover{color:#FF9933;}
         letter-spacing:2px;
 }
 
-        .hero-content{
-            position:absolute;
-            top:50%;
-            left:50%;
-            transform:translate(-50%,-50%);
-            text-align:center;
-            width:90%;
-        }
+.hero-content{
+        position:absolute;
+        top:50%;
+        left:50%;
+        transform:translate(-50%,-50%);
+        text-align:center;
+        width:90%;
+}
 
-        .hero-content h1{
-            font-size:50px;
-            letter-spacing:4px;
-            margin-bottom:25px;
-            font-weight:500;
-        }
+.hero-content h1{
+        font-size:50px;
+        letter-spacing:4px;
+        margin-bottom:25px;
+        font-weight:500;
+}
 
-        .line{
-            width:200px;
-            height:1px;
-            background:white;
-            margin:auto;
-            margin-bottom:25px;
-        }
+.line{
+        width:200px;
+        height:1px;
+        background:white;
+        margin:auto;
+        margin-bottom:25px;
+}
 
-        .countdown{
-            font-size:20px;
-        }
-
+.countdown{font-size:20px;}
         .footer{
-            position:absolute;
-            bottom:30px;
-            left:30px;
-            font-size:18px;
+                position:absolute;
+                bottom:30px;
+                left:30px;
+                font-size:18px;
         }
-
         .footer a{
-            color:white;
-            text-decoration:none;
+                color:white;
+                text-decoration:none;
         }
 
+/* ================= container1 ================= */
 
-        /* ================= container1 ================= */
+.holiday-title{
+        text-align:center;
+        padding:40px 20px;
+}
+.holiday-title h2{
+        font-size:40px;
+        color:#101820;
+}
+.gallery{
+        max-width:1200px;
+        margin:auto;
+        padding:0 20px 50px;
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:30px;
+}
+.card{
+        background:#F2AA4C;
+        border-radius:10px;
+        overflow:hidden;
+        box-shadow:0 5px 15px rgba(0,0,0,.15);
+        transition:.3s;
+}
+.card:hover{transform:translateY(-8px);}
+.card img{
+        width:100%;
+        display:block;
+}
+.card-content{padding:20px;}
+.card-content h4{
+        font-size:22px;
+        color:#101820;
+}
 
-        .holiday-title{
-            text-align:center;
-            padding:40px 20px;
-        }
-        .holiday-title h2{
-            font-size:40px;
-            color:#101820;
-        }
-        .gallery{
-            max-width:1200px;
-            margin:auto;
-            padding:0 20px 50px;
-            display:grid;
-            grid-template-columns:repeat(3,1fr);
-            gap:30px;
-        }
-        .card{
-            background:#F2AA4C;
-            border-radius:10px;
-            overflow:hidden;
-            box-shadow:0 5px 15px rgba(0,0,0,.15);
-            transition:.3s;
-        }
-        .card:hover{
-            transform:translateY(-8px);
-        }
-        .card img{
-            width:100%;
-            display:block;
-        }
-        .card-content{
-            padding:20px;
-        }
-        .card-content h4{
-            font-size:22px;
-            color:#101820;
-        }
+/* ================= container2 ================= */
 
-        /* ================= container2 ================= */
-
-       .projects{
-           max-width:1200px;
-           margin:auto;
-           padding:60px 20px;
-       }
+.projects{
+        max-width:1200px;
+        margin:auto;
+        padding:60px 20px;
+}
        
-       .section-heading{
-           font-size:38px;
-           font-weight:400;
-           margin-bottom:40px;
-           padding-bottom:15px;
-           border-bottom:1px solid #ddd;
-       }
+.section-heading{
+        font-size:38px;
+        font-weight:400;
+        margin-bottom:40px;
+        padding-bottom:15px;
+        border-bottom:1px solid #ddd;
+}
        
-       .project-gallery{
-           display:grid;
-           grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-           gap:25px;
-       }
+.project-gallery{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        gap:25px;
+}
        
-       .project-card{
-           position:relative;
-           overflow:hidden;
-       }
+.project-card{
+        position:relative;
+        overflow:hidden;
+}
        
-       .project-card img{
-           width:100%;
-           display:block;
-       }
+.project-card img{
+        width:100%;
+        display:block;
+}
        
-       .project-tag{
-           position:absolute;
-           top:0;
-           left:0;
-           background:#000;
-           color:#fff;
-           padding:10px 18px;
-           font-size:15px;
-       }
+.project-tag{
+        position:absolute;
+        top:0;
+        left:0;
+        background:#000;
+        color:#fff;
+        padding:10px 18px;
+        font-size:15px;
+}
        
-       /* ================= ABOUT ================= */
+/* ================= ABOUT ================= */
        
        .about{
            max-width:1200px;
