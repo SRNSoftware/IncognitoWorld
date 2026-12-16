@@ -20,8 +20,9 @@ header{
         display:flex;
         align-items:center;
         justify-content:space-between;
-        position:relative;
-        z-index:2;
+        position:absolute; /* <-- CHANGE 1 */
+        background:transparent; /* <-- CHANGE 2 */
+        z-index:10; /* <-- CHANGE 3, must be above overlay */
 }           
 
 /* Navigation */
@@ -55,7 +56,7 @@ nav a:hover{color:#FF9933;}
         white-space:nowrap;
 }
 .sign-btn:hover{
-        background:transparent;
+        background:#FF9933;
         color:#fff;
         border:2px solid #FF9933;
 }
@@ -84,7 +85,8 @@ nav a:hover{color:#FF9933;}
         width:100%;
         height:100%;
         background:rgba(0,0,0,.35);
-        position:absolute;            
+        position:absolute;
+        z-index:1; /* <-- ADD THIS */
 }        
 
 .logo{
@@ -103,6 +105,7 @@ nav a:hover{color:#FF9933;}
         transform:translate(-50%,-50%);
         text-align:center;
         width:90%;
+        z-index:2; /* <-- ADD THIS */
 }
 
 .hero-content h1{
