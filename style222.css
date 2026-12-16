@@ -7,8 +7,9 @@
 html{scroll-behavior:smooth;}
 
 body{
-        background-image:url("bg_img-1.png");
         font-family:"Raleway",sans-serif;
+        background:#f4f4f4;
+        color:#333;
 }
 
 /* ================= HEADER ================= */ 
@@ -74,7 +75,7 @@ nav a:hover{color:#FF9933;}
 .hero{
         width:100%;
         height:85vh;
-        /*background:url("bg_img-1.png") center/cover no-repeat;*/
+        background:url("bg_img-1.png") center/cover no-repeat;
         position:relative;
         color:white;
 }
