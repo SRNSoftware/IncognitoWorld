@@ -25,6 +25,12 @@ header{
         z-index:10; /* <-- CHANGE 3, must be above overlay */
 }           
 
+.header-logo{
+        color:white;
+        font-size:30px;
+        letter-spacing:2px;
+}
+
 /* Navigation */
 nav{
         display:flex;
