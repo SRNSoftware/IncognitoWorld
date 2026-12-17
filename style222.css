@@ -388,6 +388,7 @@ nav a:hover{color:#FF9933;}
                 font-size:24px;
                 top:20px;
                 left:20px;
+                color:white;
         }
         .gallery{grid-template-columns:repeat(2,1fr);}
         .countdown{font-size:22px;}
@@ -429,7 +430,7 @@ nav a:hover{color:#FF9933;}
 
 @media(max-width:480px){
         .logo{
-                font-size:12px;
+                font-size:17px;
                 letter-spacing:2px;
                 gap:8px;
         }
