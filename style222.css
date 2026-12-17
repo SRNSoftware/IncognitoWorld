@@ -427,6 +427,12 @@ nav a:hover{color:#FF9933;}
         }
 
 @media(max-width:480px){
+        .logo{
+                font-size:17px;
+                letter-spacing:2px;
+                gap:8px;
+        }
+
         .mobile-nav{
                 position:absolute;
                 top:75px;
