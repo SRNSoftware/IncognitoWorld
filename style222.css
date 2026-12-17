@@ -25,11 +25,11 @@ header{
         z-index:10; /* <-- CHANGE 3, must be above overlay */
 }           
 
-.header-logo{
+/*.header-logo{
         color:white;
         font-size:30px;
         letter-spacing:2px;
-}
+}*/
 
 /* Navigation */
 nav{
@@ -103,6 +103,7 @@ nav a:hover{color:#FF9933;}
         font-weight:700;
         letter-spacing:3px;
         white-space:nowrap;
+        color: white;
 }
 
 
