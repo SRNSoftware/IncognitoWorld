@@ -96,13 +96,15 @@ nav a:hover{color:#FF9933;}
 }        
 
 .logo{
-        position:absolute;
-        top:30px;
-        left:30px;
+        display:flex;
+        align-items:center;
+        gap:12px;
         font-size:20px;
         font-weight:700;
         letter-spacing:3px;
+        white-space:nowrap;
 }
+
 
 .hero-content{
         position:absolute;
