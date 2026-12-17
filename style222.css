@@ -122,9 +122,10 @@ nav a:hover{color:#FF9933;}
 }
 
 .line{
-        width:200px;
-        height:1px;
-        background:white;
+        text-align:center;
+        color:white;
+        font-size:18px;
+        letter-spacing:2px;
         margin:auto;
         margin-bottom:25px;
 }
