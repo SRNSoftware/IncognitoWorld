@@ -328,7 +328,7 @@ nav a:hover{color:#FF9933;}
 }
        
 .dham-content h2 {
-        font-family: 'Georgia', 'Times New Roman', serif;
+        /*font-family: 'Georgia', 'Times New Roman', serif;*/
         font-size: clamp(24px, 3.4vw, 36px);
         line-height: 1.18;
         font-weight: 700;
