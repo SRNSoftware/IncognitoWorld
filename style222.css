@@ -118,7 +118,7 @@ nav a:hover{color:#FF9933;}
         font-weight:500;
 }
 
-.footer-line{
+.hero-line{
         text-align:center;
         color:white;
         font-size:18px;
@@ -341,12 +341,15 @@ nav a:hover{color:#FF9933;}
 
 /* ================= FOOTER ================= */
 
-.hero-footer{
+.footer{
         background:#111111;
         color:#fff;
         padding:70px 7% 55px;
+        position:relative;
+        z-index:10;
+        width:100%;
 }
-.hero-footer-top{
+.footer-top{
         display:flex;
         justify-content:space-between;
         gap:40px;
@@ -376,7 +379,7 @@ nav a:hover{color:#FF9933;}
 .links a:hover{
         opacity:.6;
 }
-.line{
+.footer-line{
         height:1px;
         background:#777;
         margin:65px 0 45px;
@@ -497,7 +500,7 @@ nav a:hover{color:#FF9933;}
         }
         .logo-box{width:100%;}
         .links{align-items:center;}
-        .line{margin:45px 0 35px;}
+        .footer-line{margin:45px 0 35px;}
 }
 
 @media(max-width:480px){
@@ -570,7 +573,7 @@ nav a:hover{color:#FF9933;}
                 font-size:11px;
                 letter-spacing:1.2px;
         }
-        .line{margin:38px 0 30px;}
+        .footer-line{margin:38px 0 30px;}
         .social{gap:10px;}
         .social a{
                 width:38px;
