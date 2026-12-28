@@ -21,7 +21,6 @@ header{
         align-items:center;
         justify-content:space-between;
         position:absolute;
-        top:25px;                                /* <-- Line 24, YE ADD KARO */
         left:0;
         background:transparent;
         z-index:10;
