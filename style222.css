@@ -21,6 +21,8 @@ header{
         align-items:center;
         justify-content:space-between;
         position:absolute;
+        top:25px;                                /* <-- Line 24, YE ADD KARO */
+        left:0;
         background:transparent;
         z-index:10;
 }           
@@ -133,6 +135,8 @@ nav a:hover{color:#FF9933;}
                 bottom:30px;
                 left:30px;
                 font-size:18px;
+                z-index:2;  
+                color:white;
         }
         .hero-footer a{
                 color:white;
@@ -167,6 +171,8 @@ nav a:hover{color:#FF9933;}
 .card:hover{transform:translateY(-8px);}
 .card img{
         width:100%;
+        height:220px;        
+        object-fit:cover; 
         display:block;
 }
 .card-content{padding:20px;}
@@ -271,6 +277,7 @@ nav a:hover{color:#FF9933;}
 .sections-wrapper {
         max-width: 1200px;
         margin: 0 auto;
+        padding:0 20px;
         display: flex;
         flex-direction: column;
         gap: clamp(24px, 4vw, 44px);
@@ -348,6 +355,7 @@ nav a:hover{color:#FF9933;}
         position:relative;
         z-index:10;
         width:100%;
+        margin-top:60px;
 }
 .footer-top{
         display:flex;
@@ -415,7 +423,8 @@ nav a:hover{color:#FF9933;}
                 position:absolute;
                 top:75px;
                 right:25px;
-                width:450px;
+                width:calc(100vw - 50px);
+                max-width:320px;
                 display:none;
                 flex-direction:column;
                 background:rgba(15,16,18,0.95);
@@ -449,8 +458,6 @@ nav a:hover{color:#FF9933;}
         .hero-content h1{font-size:42px;}
         .logo{
                 font-size:24px;
-                top:20px;
-                left:20px;
                 color:white;
         }
         .gallery{grid-template-columns:repeat(2,1fr);}
