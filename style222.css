@@ -339,6 +339,72 @@ nav a:hover{color:#FF9933;}
 /* Extra space only above the first card */
 .dham-card:first-child {margin-top: clamp(24px, 5vw, 60px);}
 
+/* ================= FOOTER ================= */
+
+.footer{
+        background:#111111;
+        color:#fff;
+        padding:70px 7% 55px;
+}
+.footer-top{
+        display:flex;
+        justify-content:space-between;
+        gap:40px;
+}
+.logo-box h2{
+        font-size:28px;
+        letter-spacing:1px;
+        line-height:1;
+}
+.logo-box p{
+        font-size:11px;
+        letter-spacing:1.5px;
+        margin-top:8px;
+}
+.links{
+        display:flex;
+        flex-direction:column;
+        gap:9px;
+}
+.links a{
+        color:#fff;
+        text-decoration:none;
+        font-size:12px;
+        letter-spacing:1.5px;
+        white-space:nowrap;
+}
+.links a:hover{
+        opacity:.6;
+}
+.line{
+        height:1px;
+        background:#777;
+        margin:65px 0 45px;
+}
+.social{
+        display:flex;
+        justify-content:center;
+        gap:14px;
+}
+.social a{
+        width:42px;
+        height:42px;
+        border:1px solid #fff;
+        border-radius:50%;
+        color:#fff;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-decoration:none;
+        font-size:14px;
+}
+.copyright{
+        text-align:center;
+        font-size:13px;
+        margin-top:28px;
+        letter-spacing:.5px;
+}
+
 /* ================= RESPONSIVE ================= */
 
 @media(max-width:768px){
@@ -386,10 +452,10 @@ nav a:hover{color:#FF9933;}
         }
         .gallery{grid-template-columns:repeat(2,1fr);}
         .countdown{font-size:22px;}
-        .section-heading{  font-size:32px;}
+        .section-heading{font-size:32px;}
         .project-gallery,
         .team-gallery{
-               grid-template-columns:repeat(2,1fr);
+                grid-template-columns:repeat(2,1fr);
         }
         .dham-card,
         .dham-card:nth-child(even) {
@@ -420,7 +486,19 @@ nav a:hover{color:#FF9933;}
                font-size: 14px;
                line-height: 1.5;
         }
+        .footer{
+                padding:50px 25px 45px;
+                text-align:center;
         }
+        .footer-top{
+                flex-direction:column;
+                align-items:center;
+                gap:32px;
+        }
+        .logo-box{width:100%;}
+        .links{align-items:center;}
+        .line{margin:45px 0 35px;}
+}
 
 @media(max-width:480px){
         .logo{
@@ -474,12 +552,27 @@ nav a:hover{color:#FF9933;}
         }
         .gallery{grid-template-columns:1fr;}
         .holiday-title h2{font-size:30px;}
-        .footer{
-                font-size:14px;
-                left:20px;
-                bottom:20px;
-        }
         .section-heading{font-size:28px;}
         .project-gallery,
         .team-gallery{grid-template-columns:1fr;}
+        .footer{padding:40px 18px 35px;}
+        .logo-box h2{font-size:24px;}
+        .logo-box p{font-size:10px;}
+        .footer-top{gap:26px;}
+        .links{gap:8px;}
+        .links a{
+                font-size:11px;
+                letter-spacing:1.2px;
         }
+        .line{margin:38px 0 30px;}
+        .social{gap:10px;}
+        .social a{
+                width:38px;
+                height:38px;
+                font-size:13px;
+        }
+        .copyright{
+                font-size:12px;
+                margin-top:22px;
+        }
+}
