@@ -118,7 +118,7 @@ nav a:hover{color:#FF9933;}
         font-weight:500;
 }
 
-.line{
+.footer-lineline{
         text-align:center;
         color:white;
         font-size:18px;
@@ -128,13 +128,13 @@ nav a:hover{color:#FF9933;}
 }
 
 .countdown{font-size:20px;}
-        .footer{
+        .hero-footer{
                 position:absolute;
                 bottom:30px;
                 left:30px;
                 font-size:18px;
         }
-        .footer a{
+        .hero-footer a{
                 color:white;
                 text-decoration:none;
         }
@@ -341,12 +341,12 @@ nav a:hover{color:#FF9933;}
 
 /* ================= FOOTER ================= */
 
-.footer{
+.hero-footer{
         background:#111111;
         color:#fff;
         padding:70px 7% 55px;
 }
-.footer-top{
+.hero-footer-top{
         display:flex;
         justify-content:space-between;
         gap:40px;
