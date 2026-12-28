@@ -170,7 +170,9 @@ nav a:hover{color:#FF9933;}
 .card:hover{transform:translateY(-8px);}
 .card img{
         width:100%;
-        height:220px;        
+        height:220px;
+        object-fit:cover;   /* <-- ADD KARO */
+        display:block;      /* <-- ADD KARO */    
 }
 .card-content{padding:20px;}
 .card-content h4{
@@ -470,7 +472,7 @@ nav a:hover{color:#FF9933;}
                align-items: stretch;
                padding: 14px;
                gap: 14px;
-               max-width: 92%;
+               max-width: 100%;
                margin-left: auto;
                margin-right: auto;
         }
@@ -513,41 +515,7 @@ nav a:hover{color:#FF9933;}
                 letter-spacing:2px;
                 gap:8px;
         }
-
-        .mobile-nav{
-                position:absolute;
-                top:75px;
-                right:25px;
-                width:310px;
-                display:none;
-                flex-direction:column;
-                background:rgba(15,16,18,0.95);
-                border:1px solid rgba(255,255,255,0.2);
-                border-radius:15px;
-                padding:15px;
-                z-index:10;
-        }
-
-        .mobile-nav.active{display:flex;}
-
-        .mobile-nav a{
-                color:white;
-                text-decoration:none;
-                padding:12px;
-                font-size:13px;
-                letter-spacing:2px;
-        }
-
-        .mobile-nav a:hover{
-                background:rgba(255,255,255,0.1);
-                border-radius:8px;
-        }
-
-        .menu{
-                display:block;
-                margin-left:auto;
-        }
-        
+        .mobile-nav{right:18px;}
         header{
                 min-height:70px;
                 padding:0 18px;
