@@ -550,6 +550,12 @@ nav a:hover{color:#FF9933;}
                 font-size:30px;
                 letter-spacing:2px;
         }
+        .hero-footer{
+                font-size:14px;
+                left:20px;
+                bottom:20px;
+        }
+
         .gallery{grid-template-columns:1fr;}
         .holiday-title h2{font-size:30px;}
         .section-heading{font-size:28px;}
