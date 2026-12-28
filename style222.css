@@ -172,8 +172,6 @@ nav a:hover{color:#FF9933;}
 .card img{
         width:100%;
         height:220px;        
-        object-fit:cover; 
-        display:block;
 }
 .card-content{padding:20px;}
 .card-content h4{
